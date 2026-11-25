@@ -7,7 +7,7 @@
 #include "main.hpp"
 
 template <unsigned char CAP>
-inline static void handle_event(bool Fkey_held, str_acc_t<CAP> *acc,
+void handle_event(bool Fkey_held, str_acc_t<CAP> *acc,
                                 const keypad4x4_state_t keypad_states, int i,
                                 float *res) {
     if (keypad_states.view('=')) {
